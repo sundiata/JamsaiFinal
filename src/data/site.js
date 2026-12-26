@@ -10,26 +10,25 @@ export const contact = {
 };
 
 export const payment = {
-  wave: '3799053',
-  aps: '7013415',
+  wave: '866636020',
+  aps: '877013415',
   bank: 'AGIB Bank Ltd',
   account: '003101020236146164'
 };
 
 export const impactNote =
-  'Ramadan 120 food pakages are been park hoousehols on the list2026 we served 1,663 direct beneficiaries across 17 communities,  4 schools and 1 association, through our clothing and  school materials donation campaigns.';
-
+''
 export const stats = [
-  { value: 1663, label: 'Direct beneficiaries' },
+  { value: 1862, label: 'Direct beneficiaries' },
   { value: 17, label: 'Communities reached' },
-  { value: 4, label: 'Schools supported' },
+  { value: 5, label: 'Schools supported' },
   { value: 1, label: 'Partner association' }
 ];
 
 export const aboutStats = [
-  { value: 1663, label: 'Direct beneficiaries' },
+  { value: 1862, label: 'Direct beneficiaries' },
   { value: 17, label: 'Communities reached' },
-  { value: 4, label: 'Schools supported' },
+  { value: 5, label: 'Schools supported' },
   { value: 40, label: 'Active members' }
 ];
 
@@ -104,20 +103,20 @@ export const futurePrograms = [
 /** `short` shows on the home page, `bio` on the about page. */
 export const team = [
   {
-    name: 'Salimatou Abubacarr Jammeh',
+    name: 'Dr Salimatou Abubacarr Jammeh',
     role: 'President & Founder',
     shortRole: 'President & Founder',
     img: '/img/ummAisha.jpeg',
-    short: 'A 6th-year medical student who founded JamSai to spread kindness: clothing donations, school drives and community support.',
-    bio: 'A 6th-year medical student, guided by a faith that emphasises helping one another. Founded JamSai to deliver hope through clothing donations, school drives and community support.'
+    short: 'Founded JamSai to spread kindness: clothing donations, school drives and community support.',
+    bio: 'Guided by a faith that emphasises helping one another. Founded JamSai to deliver hope through clothing donations, school drives and community support.'
   },
   {
-    name: 'Amie Jammeh',
+    name: ' Dr Amie Jammeh',
     role: 'Secretary & Co-founder',
     shortRole: 'Secretary & Co-founder',
     img: '/img/SisterSally.jpeg',
-    short: 'A PhD researcher and educationist leading clothing and school  donation drives across the country.',
-    bio: 'A PhD researcher and educationist leading clothing, school  donation drives, committed to resilience, empowerment and a stronger sense of community.'
+    short: ' Leading clothing and school  donation drives across the country.',
+    bio: ' Leading clothing, school  donation drives, committed to resilience, empowerment and a stronger sense of community.'
   },
   {
     name: 'Sefaye Saidy',
